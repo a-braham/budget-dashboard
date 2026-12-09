@@ -1,6 +1,5 @@
-import React from 'react';
-const Header: React.FC = (props) => {
-    return <div>Webpack is cool</div>;
+const Footer = () => {
+    return <footer>&copy; Budget</footer>;
 };
 
-export default Header;
+export default Footer;

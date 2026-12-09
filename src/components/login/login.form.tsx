@@ -1,6 +1,5 @@
-import React from 'react';
-const Login: React.FC = (props) => {
-    return <div>Webpack is cool</div>;
+const LoginForm = () => {
+    return <div>Login</div>;
 };
 
-export default Login;
+export default LoginForm;
